@@ -1,0 +1,22 @@
+# Build artifacts — TA
+decrypt_gzip/ta/*.ta
+decrypt_gzip/ta/*.elf
+decrypt_gzip/ta/*.map
+decrypt_gzip/ta/*.dmp
+decrypt_gzip/ta/*.stripped.elf
+decrypt_gzip/ta/*.o
+decrypt_gzip/ta/ta_header.c
+
+# Build artifacts — CA
+decrypt_gzip/host/decrypt_gzip
+decrypt_gzip/host/*.o
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / IDE
+.vscode/
+*.swp
+*~
